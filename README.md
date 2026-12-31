@@ -1,4 +1,4 @@
-﻿# Mon Projet
+﻿## Objectif du projet
 
-Feature login en cours de développement.
-Projet realise dans le cadre de Data Maroc Bootcamps.
+Ce projet est réalisé dans le cadre de Data Maroc Bootcamps
+pour pratiquer Git et GitHub.
